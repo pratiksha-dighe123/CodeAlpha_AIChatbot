@@ -30,7 +30,7 @@ public class ResponseManager {
 
         } else {
 
-            return "Sorry, I don't understand.";
+            return "Sorry, I don't understand";
         }
     }
 }
