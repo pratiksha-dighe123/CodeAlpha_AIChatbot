@@ -8,7 +8,7 @@ public class ResponseManager {
 
             return "Hello! Nice to meet you.";
 
-        } else if (message.contains("how are you")) {
+        } else if (message.contains("how are you?")) {
 
             return "I am doing great!";
 
