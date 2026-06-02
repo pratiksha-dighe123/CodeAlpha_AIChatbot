@@ -18,7 +18,7 @@ public class ResponseManager {
 
         } else if (message.contains("college")) {
 
-            return "College life is full of learning.";
+            return "College life is full of learning";
 
         } else if (message.contains("project")) {
 
