@@ -26,7 +26,7 @@ public class ResponseManager {
 
         } else if (message.contains("bye")) {
 
-            return "Goodbye! Have a great day.";
+            return "Goodbye! Have a great day";
 
         } else {
 
