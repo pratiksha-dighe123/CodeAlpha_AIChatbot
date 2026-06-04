@@ -30,7 +30,7 @@ public class Main {
 
             FileManager.saveChat(userMessage, response);
 
-            if (userMessage.equalsIgnoreCase("bye")) {
+            if (userMessage.equalsIgnoreCase("bye..")) {
 
                 break;
             }
