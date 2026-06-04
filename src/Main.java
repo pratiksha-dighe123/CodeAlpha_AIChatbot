@@ -8,9 +8,9 @@ public class Main {
 
         ChatBot bot = new ChatBot("CodeAlphaBot");
 
-        System.out.println("=================================");
+        System.out.println("================================");
         System.out.println("     AI CHATBOT SYSTEM");
-        System.out.println("=================================");
+        System.out.println("================================");
 
         System.out.println(bot.getBotName() +
                 " : Hello! Type 'bye' to exit.");
@@ -30,7 +30,7 @@ public class Main {
 
             FileManager.saveChat(userMessage, response);
 
-            if (userMessage.equalsIgnoreCase("bye..")) {
+            if (userMessage.equalsIgnoreCase("bye")) {
 
                 break;
             }
