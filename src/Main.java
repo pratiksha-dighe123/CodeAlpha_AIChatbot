@@ -13,7 +13,7 @@ public class Main {
         System.out.println("================================");
 
         System.out.println(bot.getBotName() +
-                " : Hello! Type 'bye' to exit.");
+                " : Hello! Type 'bye' to exit. ");
 
         while (true) {
 
